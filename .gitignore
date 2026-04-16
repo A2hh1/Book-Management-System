@@ -1,0 +1,41 @@
+# =========================
+# Maven / Build
+# =========================
+target/
+build/
+out/
+
+# =========================
+# IDE Files
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+config.properties
+src/main/resources/config.properties
+secrets.properties
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
